@@ -1,0 +1,53 @@
+<odoo>
+
+  <record id="view_room_room_form" model="ir.ui.view">
+    <field name="name">room.room.form</field>
+    <field name="model">room.room</field>
+    <field name="arch" type="xml">
+      <form>
+        <sheet>
+          <div class="oe_button_box" name="button_box">
+            <button name="action_view_bookings" type="object" class="oe_stat_button" icon="fa-calendar">
+              <field name="booking_count" widget="statinfo" string="Reservas"/>
+            </button>
+          </div>
+          <div class="oe_title">
+            <h1><field name="name" placeholder="Nombre de la sala..."/></h1>
+          </div>
+          <group>
+            <group>
+              <field name="capacity"/>
+              <field name="location"/>
+              <field name="color" widget="color_picker"/>
+            </group>
+            <group>
+              <field name="active" invisible="1"/>
+              <field name="equipment"/>
+            </group>
+          </group>
+        </sheet>
+      </form>
+    </field>
+  </record>
+
+  <record id="view_room_room_list" model="ir.ui.view">
+    <field name="name">room.room.list</field>
+    <field name="model">room.room</field>
+    <field name="arch" type="xml">
+      <tree>
+        <field name="name"/>
+        <field name="location"/>
+        <field name="capacity"/>
+        <field name="booking_count"/>
+      </tree>
+    </field>
+  </record>
+
+  <record id="action_room_room" model="ir.actions.act_window">
+    <field name="name">Salas</field>
+    <field name="res_model">room.room</field>
+    <field name="view_mode">list,form</field>
+    <field name="help" type="html"><p class="o_view_nocontent_smiling_face">Crea tu primera sala de reuniones</p></field>
+  </record>
+
+</odoo>

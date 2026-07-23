@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_room_room_user,room.room user,model_room_room,base.group_user,1,0,0,0
+access_room_room_manager,room.room manager,model_room_room,base.group_system,1,1,1,1
+access_room_booking_user,room.booking user,model_room_booking,base.group_user,1,1,1,1
+access_room_booking_manager,room.booking manager,model_room_booking,base.group_system,1,1,1,1

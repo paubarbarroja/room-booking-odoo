@@ -1,0 +1,8 @@
+<odoo noupdate="1">
+  <record id="seq_room_booking" model="ir.sequence">
+    <field name="name">Room Booking</field>
+    <field name="code">room.booking</field>
+    <field name="prefix">RB-%(year)s-</field>
+    <field name="padding">4</field>
+  </record>
+</odoo>

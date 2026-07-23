@@ -1,0 +1,23 @@
+<odoo noupdate="1">
+  <record id="room_demo_1" model="room.room">
+    <field name="name">Sala Ágata</field>
+    <field name="capacity">6</field>
+    <field name="location">Planta 1</field>
+    <field name="equipment">Proyector, pizarra blanca</field>
+    <field name="color">1</field>
+  </record>
+  <record id="room_demo_2" model="room.room">
+    <field name="name">Sala Basalto</field>
+    <field name="capacity">10</field>
+    <field name="location">Planta 2</field>
+    <field name="equipment">Videoconferencia, TV 65"</field>
+    <field name="color">4</field>
+  </record>
+  <record id="room_demo_3" model="room.room">
+    <field name="name">Sala Cuarzo</field>
+    <field name="capacity">2</field>
+    <field name="location">Planta 1</field>
+    <field name="equipment">Mesa individual</field>
+    <field name="color">7</field>
+  </record>
+</odoo>

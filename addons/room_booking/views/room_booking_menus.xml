@@ -1,0 +1,11 @@
+<odoo>
+
+  <menuitem id="menu_room_booking_root" name="Reserva de Salas" sequence="60"/>
+
+  <menuitem id="menu_room_booking" name="Reservas"
+            parent="menu_room_booking_root" action="action_room_booking" sequence="10"/>
+
+  <menuitem id="menu_room_room" name="Salas"
+            parent="menu_room_booking_root" action="action_room_room" sequence="20"/>
+
+</odoo>
